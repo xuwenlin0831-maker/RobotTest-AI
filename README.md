@@ -2,24 +2,25 @@
 
 RobotTest-AI 当前聚焦一件事：让团队通过同一份 Skill，把需求资料整理成符合 Teambition（TB）17 列导入模板的测试用例。
 
-项目主推 **Codex 项目式使用**，同时提供 ChatGPT 网页端的简化兼容说明。当前不包含 TB 自动上传，也未打包为 Plugin。
+项目主推 **Codex 使用**：组员个人安装首选 GitHub 链接配合 `$skill-installer`，仓库项目式打开用于规则维护与协作。同时提供 ChatGPT 网页端的简化兼容说明。当前不包含 TB 自动上传，也未打包为 Plugin。
 
 ## 当前状态
 
-- 当前里程碑：`P01 Skill标准化与组内培训`
-- 阶段状态：已完成
-- 完成日期：`2026-09-22`
+- 已完成里程碑：`P01 Skill标准化与组内培训`（2026-09-22）
+- 当前阶段：`P02 真实需求到 TB 的闭环试点验证`
+- P02 状态：准备中，等待真实需求
 - Skill：`vehicle-testcase-lifecycle`
 - Skill 版本：`v0.2.1`
 - Skill 状态：规划中－待试用
 - 输出标准：TB 17 列模板
-- 下一阶段：`P02 真实需求到 TB 的闭环试点验证`
 
-Skill 仍保持“规划中－待试用”，因为尚未完成真实需求生成和 TB 非生产试导入。P01 完成代表规则、教程和培训材料已具备，不代表端到端业务闭环已经验证。
+Skill 仍保持“规划中－待试用”，因为尚未完成真实需求生成和 TB 非生产试导入。P01 完成代表规则、教程和培训材料已具备，不代表端到端业务闭环已经验证。当前交接与下一步见 [2026-09-30 项目交接](docs/项目交接_2026-09-30.md)。
 
 ## P01 阶段成果
 
 P01 已完成 Skill 核心规则、安装使用教程、培训材料和脱敏 Demo，并支持组内培训与知识库发布。
+
+维护人已确认组内知识库资料同步完成：项目导航保留带框架图的原版，后续依次提供安装与使用、生成速查与模板、Demo 与示例、阶段进展。内部资料留在组内知识库，不随公开仓库发布。
 
 本地归档目录：
 
@@ -53,7 +54,7 @@ P01 已完成 Skill 核心规则、安装使用教程、培训材料和脱敏 De
 
 ## Codex 快速开始
 
-1. 克隆或下载本仓库，并在 Codex 中打开仓库根目录。
+1. 组员按 [安装说明](.agents/skills/vehicle-testcase-lifecycle/INSTALL.md) 用 GitHub 链接和 `$skill-installer` 安装完整 Skill；规则维护者也可在 Codex 中打开整个仓库。
 2. 新开对话，输入 `$vehicle-testcase-lifecycle` 显式调用 Skill。
 3. 提供生成范围、来源资料、编写人、创建日期、用例等级和用例类型。
 4. 明确要求生成本地 TB Excel；生成后人工评审，再决定是否上传 TB。
@@ -103,7 +104,7 @@ P01 已完成 Skill 核心规则、安装使用教程、培训材料和脱敏 De
 | 阶段 | 目标 | 状态 |
 | --- | --- | --- |
 | P01 | Skill 规则、安装教程、培训 PPT、Word 手册和 Demo | 已完成 |
-| P02 | 使用真实需求生成17列文件并完成 TB 非生产试导入 | 下一阶段 |
+| P02 | 使用真实需求生成17列文件并完成 TB 非生产试导入 | 准备中，等待真实需求 |
 | P03 | 邀请1～2名组员独立试用，收集理解和使用问题 | 待开展 |
 | P04 | 根据试点结果完善 FAQ、Skill 和基础用例治理规范 | 待开展 |
 | P05 | 评估 Plugin、TB 集成和受控自动化能力 | 暂不开展 |
@@ -147,17 +148,16 @@ RobotTest-AI/
 新设备应先从 GitHub 获取最新仓库，再按以下顺序读取：
 
 1. `README.md`
-2. `.agents/skills/vehicle-testcase-lifecycle/SKILL.md`
-3. `.agents/skills/vehicle-testcase-lifecycle/references/tb_template_schema.md`
-4. `.agents/skills/vehicle-testcase-lifecycle/tests/acceptance-checklist.md`
-5. `docs/Codex使用教程.md`
-6. `docs/常见问题FAQ.md`
+2. `docs/项目交接_2026-09-30.md`
+3. `.agents/skills/vehicle-testcase-lifecycle/SKILL.md`
+4. `.agents/skills/vehicle-testcase-lifecycle/references/tb_template_schema.md`
+5. `.agents/skills/vehicle-testcase-lifecycle/tests/acceptance-checklist.md`
 
 推荐新对话开场：
 
 ```text
-请先阅读本仓库 README.md、vehicle-testcase-lifecycle Skill、TB 模板规则和验收清单。
-先总结项目目标、P01 已完成事项、当前规则、P02 下一步和授权边界。
+请先阅读本仓库 README.md、docs/项目交接_2026-09-30.md 和 vehicle-testcase-lifecycle Skill。
+先总结 P01 已完成事项、P02 当前缺少的真实输入、TB 17 列规则和两级授权边界。
 不要立即修改文件、上传 GitHub、上传 TB 或发送外部消息；需要执行时先说明具体范围。
 ```
 
@@ -166,6 +166,7 @@ RobotTest-AI/
 ## 更多资料
 
 - [Codex 使用教程](docs/Codex使用教程.md)
+- [2026-09-30 项目交接](docs/项目交接_2026-09-30.md)
 - [ChatGPT 网页端使用](docs/ChatGPT网页端使用.md)
 - [培训 PPT 大纲](docs/培训PPT大纲_RobotTest-AI_v0.1.md)
 - [最小 Demo：状态灯用例生成](examples/最小Demo_状态灯用例生成.md)

@@ -4,26 +4,26 @@
 
 本教程适用于使用 Codex 桌面端、CLI 或 IDE 扩展，并希望基于统一规则生成 TB 测试用例的成员。
 
-## 1. 获取项目
+## 1. 首选：从 GitHub 安装 Skill
 
-仓库发布后，从 GitHub 克隆：
+在 Codex 中调用 `$skill-installer`，发送：
 
-```powershell
-git clone https://github.com/xuwenlin0831-maker/RobotTest-AI.git
-Set-Location -LiteralPath '.\RobotTest-AI'
+```text
+请使用 $skill-installer，从以下 GitHub 路径安装 vehicle-testcase-lifecycle：
+https://github.com/xuwenlin0831-maker/RobotTest-AI/tree/main/.agents/skills/vehicle-testcase-lifecycle
 ```
 
-也可以在 GitHub Desktop 中选择 `Clone repository`。如果仓库为 Private，需要先使用有权限的 GitHub 账号登录。
+安装器会把完整 Skill 放入个人 Codex skills 目录。若目标目录已存在，安装器会停止而不会覆盖；更新和知识库 ZIP 备用方式见 [安装说明](../.agents/skills/vehicle-testcase-lifecycle/INSTALL.md)。安装完成后，重启 Codex 或新开任务。
 
-## 2. 在 Codex 中打开项目
+## 2. 项目维护者：打开完整仓库
 
-在 Codex 中选择本地 `RobotTest-AI` 文件夹作为项目目录。仓库级 Skill 位于：
+需要修改团队规则或参与仓库协作时，再克隆或下载完整仓库，并在 Codex 中打开 `RobotTest-AI` 根目录。仓库中的 Skill 源目录是：
 
 ```text
 .agents/skills/vehicle-testcase-lifecycle
 ```
 
-Codex 会从仓库的 `.agents/skills` 目录发现 Skill。若刚拉取或更新后没有显示，重启 Codex或新开任务。
+仓库目录与个人安装目录用途不同。日常跨项目生成用例优先使用第 1 步的个人安装方式；不必为了调用 Skill 先学习 Git 命令。
 
 ## 3. 显式调用 Skill
 
@@ -94,7 +94,9 @@ $vehicle-testcase-lifecycle
 
 ## 8. 更新 Skill
 
-仓库管理员发布更新后，在本地仓库执行：
+个人安装用户：先查看 [安装说明](../.agents/skills/vehicle-testcase-lifecycle/INSTALL.md)和 `CHANGELOG.md`，备份确需保留的个人修改，将旧安装目录改名或移走，再运行 `$skill-installer` 安装新版；不要把新旧文件混合复制。
+
+仓库维护者：确认 GitHub 已发布新版后，可在本地仓库执行：
 
 ```powershell
 git pull
