@@ -1,5 +1,13 @@
 # CHANGELOG
 
+## v0.2.1 — 2026-09-29
+
+- 修正安装路径说明，明确仓库源目录为 `.agents/skills/vehicle-testcase-lifecycle`，当前团队 Windows 个人安装目录为 `%USERPROFILE%\.codex\skills\vehicle-testcase-lifecycle`。
+- 将 GitHub 链接配合 `$skill-installer` 调整为首选安装方式，并补充目标目录已存在时的更新处理。
+- 增加知识库离线包 `vehicle-testcase-lifecycle-v0.2.1-20260930.zip` 的备用安装、完整性检查与卸载说明。
+- 同步 Word 图文手册 v0.3；本次仅修正文档与分发说明，不修改 TB 17列规则、编写人规则、工作模式或两级授权边界。
+- Skill 状态仍为“规划中-待试用”，等待 P02 真实需求与 TB 非生产试导入验证。
+
 ## v0.2.0 — 2026-09-20
 
 - 将 Skill 放入仓库级 `.agents/skills` 目录，并补充 Codex 项目式安装、ChatGPT 网页兼容说明、FAQ 与对话示例；本项不改变 TB 输出规则。
