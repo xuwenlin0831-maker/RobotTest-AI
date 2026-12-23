@@ -1,5 +1,10 @@
 # CHANGELOG
 
+## v0.2.2 — 2026-12-23
+
+- 将内置模板和新导出的 TB 用例表首行说明从 260 磅调至 18 磅，保留完整说明、合并范围、17 列和第 4 行起写规则。
+- 增加保存后行高检查。本地样例已复核，尚未在 TB 试导入。
+
 ## v0.2.1 — 2026-09-29
 
 - 修正安装路径说明，明确仓库源目录为 `.agents/skills/vehicle-testcase-lifecycle`，当前团队 Windows 个人安装目录为 `%USERPROFILE%\.codex\skills\vehicle-testcase-lifecycle`。

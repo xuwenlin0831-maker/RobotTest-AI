@@ -30,10 +30,10 @@ https://github.com/xuwenlin0831-maker/RobotTest-AI/tree/main/.agents/skills/vehi
 
 ## 备用方式：知识库 ZIP 手动安装
 
-当 GitHub 无法访问或自动安装失败时，使用知识库中的：
+离线安装时，核对下列包名和解压后的 `skill-registry.yaml` 版本。
 
 ```text
-vehicle-testcase-lifecycle-v0.2.1-20260930.zip
+vehicle-testcase-lifecycle-v0.2.2-20261223.zip
 ```
 
 操作步骤：
@@ -44,7 +44,7 @@ vehicle-testcase-lifecycle-v0.2.1-20260930.zip
 4. 确认最终存在 `%USERPROFILE%\.codex\skills\vehicle-testcase-lifecycle\SKILL.md`。
 5. 重启 Codex 或新开任务。
 
-公司工具箱中的同版本安装包名为 `vehicle-testcase-lifecycle_v0.2.1_待试用.zip`。两种 ZIP 都必须完整保留 `SKILL.md`、`INSTALL.md`、`CHANGELOG.md`、`skill-registry.yaml`、`agents/`、`references/` 和 `tests/`。
+从公司工具箱获取安装包时也请核对版本。ZIP 必须完整保留 `SKILL.md`、`INSTALL.md`、`CHANGELOG.md`、`skill-registry.yaml`、`agents/`、`references/` 和 `tests/`。
 
 ## 仓库项目式使用
 
